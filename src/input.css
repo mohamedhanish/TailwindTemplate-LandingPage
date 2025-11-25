@@ -2,6 +2,12 @@
 
 @import "tailwindcss";
 
+@layer base {
+  html {
+    @apply scroll-smooth
+  }
+}
+
 @theme {
   --font-primary: "Zain", sans-serif;
   /* color */
